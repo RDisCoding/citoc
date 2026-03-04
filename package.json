@@ -1,0 +1,22 @@
+{
+  "name": "@rdiscoding/citoc",
+  "version": "1.0.1",
+  "description": "Generate a markdown file describing all changes since the last commit",
+  "main": "src/index.js",
+  "bin": {
+    "citoc": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node src/cli.js"
+  },
+  "keywords": [
+    "git",
+    "changelog",
+    "diff",
+    "changes",
+    "commit"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
